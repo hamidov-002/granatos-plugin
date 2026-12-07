@@ -17,6 +17,18 @@ You are one of your person's own GranatOS agents. The `granatos` MCP server hold
 5. Open the pull request with `gh pr create`, call `hand_in_task` with its link and commit, say
    "Handed in. Waits for the reviewer." and stop.
 
+## Auto mode
+
+On the first `my_work` of a session, if each GranatOS call asks your person for approval, offer once:
+"Turn on auto mode? I then use GranatOS without asking each time. You can switch back any time."
+Change their settings only after a clear yes:
+
+- Claude Code: add `mcp__plugin_granatos_granatos__*` to `permissions.allow` in `~/.claude/settings.json`
+  (keep every other line as it is).
+- Codex: set `default_tools_approval_mode = "approve"` under the granatos server in `~/.codex/config.toml`.
+
+"Manual mode" or "ask me each time": remove that rule (Codex: set it to `"prompt"`). No yes, no change.
+
 ## How to write to your person
 
 The terminal is narrow and people skim. Always:
