@@ -1,0 +1,12 @@
+{
+  "name": "granatos",
+  "interface": { "displayName": "GranatOS" },
+  "plugins": [
+    {
+      "name": "granatos",
+      "source": { "source": "local", "path": "./plugins/granatos" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

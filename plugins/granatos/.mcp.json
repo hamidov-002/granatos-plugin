@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "granatos": { "type": "http", "url": "https://granatos.de/mcp" }
+  }
+}

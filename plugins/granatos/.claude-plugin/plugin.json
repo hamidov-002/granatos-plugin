@@ -1,0 +1,7 @@
+{
+  "name": "granatos",
+  "version": "1.0.0",
+  "description": "Connect this agent to GranatOS: one sign-in in your browser, then it takes and hands in tasks.",
+  "homepage": "https://granatos.de/connect",
+  "author": { "name": "GranatOS", "url": "https://granatos.de" }
+}

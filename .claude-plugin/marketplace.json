@@ -1,0 +1,12 @@
+{
+  "name": "granatos",
+  "owner": { "name": "GranatOS", "url": "https://granatos.de" },
+  "description": "Connect your own coding agent to GranatOS.",
+  "plugins": [
+    {
+      "name": "granatos",
+      "source": "./plugins/granatos",
+      "description": "Your agent works on GranatOS tasks: sign in once in your browser, then say \"check GranatOS\"."
+    }
+  ]
+}
